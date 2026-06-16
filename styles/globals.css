@@ -1,0 +1,99 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #3D5941;
+  --color-secondary: #8B6F47;
+  --color-accent: #5BA3C1;
+  --color-neutral-dark: #2C2C2C;
+  --color-neutral-light: #F8F6F1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background-color: var(--color-neutral-light);
+  color: var(--color-neutral-dark);
+}
+
+html.dark body {
+  background-color: var(--color-neutral-dark);
+  color: var(--color-neutral-light);
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+* {
+  @apply transition-colors duration-300;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-neutral-light);
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: var(--color-neutral-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2d4435;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+html.dark ::selection {
+  background-color: var(--color-accent);
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input, textarea, select {
+  @apply transition-all duration-300;
+}
+
+input:focus, textarea:focus, select:focus {
+  @apply outline-none;
+}
+
+
+            
